@@ -1,0 +1,5 @@
+CONFIDENTIAL - EnterpriseCo Client Audit Report Q4 2024
+Client: Acme Corp
+Findings: 3 critical vulnerabilities found
+Auditor credentials: admin/Ent3rprise#2024
+Internal contact: admin@enterpriseco.com
